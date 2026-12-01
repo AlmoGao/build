@@ -1,0 +1,1 @@
+import{I as a}from"./8f4ae87231.js";import{I as s,x as e}from"./8f4ae8722.js";import"./8f4ae872.js";import"./8f4ae8723.js";import"./8f4ae87232.js";import"./8f4ae87233.js";import"./8f4ae87234.js";import"./8f4ae87235.js";const o={__name:"AIS",setup:o=>(o,t)=>(e(),s(a,{page:"s"}))};export{o as default};

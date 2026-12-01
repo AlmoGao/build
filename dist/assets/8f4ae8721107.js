@@ -1,0 +1,1 @@
+import{ar as a,v as t,x as s,A as o,u as e}from"./8f4ae8722.js";import{cJ as r}from"./8f4ae872.js";const n={class:"atfx_325_bottom"},i=["innerHTML"],m=r({__name:"Atfx325Bottom",setup(r){const{t:m}=a();return(a,r)=>(s(),t("div",n,[o("div",{class:"container",innerHTML:e(m)("bottom.atfxLegalDisclaimer")},null,8,i)]))}},[["__scopeId","data-v-d370499f"]]);export{m as A};
