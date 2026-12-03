@@ -1,8 +1,8 @@
 [package]
-name = "ExDemo"
+name = "MANA"
 version = "3.9.2"
-description = "ExDemo Desktop Application"
-authors = ["ExDemo"]
+description = "MANA Desktop Application"
+authors = ["MANA"]
 edition = "2021"
 
 [build-dependencies]
