@@ -1,1 +1,0 @@
-import{cD as a}from"./cd8397ab.js";import{W as s}from"./cd8397ab41.js";import{e as c,v as o,x as t,S as m}from"./cd8397ab2.js";import"./cd8397ab3.js";const e={class:"page_cash"},p={__name:"Cash",setup:p=>(c(()=>{a.dispatch("updateWalletByAccount","money")}),(a,c)=>(t(),o("div",e,[m(s,{from:"cash"})])))};export{p as default};
