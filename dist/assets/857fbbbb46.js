@@ -1,1 +1,0 @@
-import{cD as a}from"./857fbbbb.js";import{W as s}from"./857fbbbb44.js";import{e as t,v as b,x as o,S as r}from"./857fbbbb2.js";import"./857fbbbb3.js";const p={class:"page_cash"},c={__name:"CryptoWallet",setup:c=>(t(()=>{a.dispatch("updateWalletByAccount","contract")}),(a,t)=>(o(),b("div",p,[r(s,{from:"crypto"})])))};export{c as default};

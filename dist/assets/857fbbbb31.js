@@ -1,1 +1,0 @@
-import{I as b}from"./857fbbbb32.js";import{I as s,x as o}from"./857fbbbb2.js";import"./857fbbbb.js";import"./857fbbbb3.js";import"./857fbbbb33.js";import"./857fbbbb34.js";import"./857fbbbb35.js";import"./857fbbbb36.js";import"./857fbbbb37.js";const t={__name:"AIC",setup:t=>(t,f)=>(o(),s(b,{page:"c"}))};export{t as default};

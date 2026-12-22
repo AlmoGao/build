@@ -1,1 +1,0 @@
-import{cD as s}from"./857fbbbb.js";import{W as a}from"./857fbbbb44.js";import{e as b,v as t,x as o,S as c}from"./857fbbbb2.js";import"./857fbbbb3.js";const e={class:"page_cash"},f={__name:"StockWallet",setup:f=>(b(()=>{s.dispatch("updateWalletByAccount","stock")}),(s,b)=>(o(),t("div",e,[c(a,{from:"stock"})])))};export{f as default};
