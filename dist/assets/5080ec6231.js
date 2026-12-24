@@ -1,0 +1,1 @@
+import{I as s}from"./5080ec6232.js";import{I as e,x as o}from"./5080ec622.js";import"./5080ec62.js";import"./5080ec623.js";import"./5080ec6233.js";import"./5080ec6234.js";import"./5080ec6235.js";import"./5080ec6236.js";import"./5080ec6237.js";const t={__name:"AIC",setup:t=>(t,m)=>(o(),e(s,{page:"c"}))};export{t as default};
