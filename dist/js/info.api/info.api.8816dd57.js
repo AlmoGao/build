@@ -1,0 +1,1 @@
+import{T as r}from"../../assets/index.0ed56c64.js";function o(t){return r({method:"post",url:"/roles/sysPara/v10/q/list",data:t})}function e(t){return r({method:"post",url:"/roles/sysPara/v10/m/update",data:t})}function a(t){return r({method:"post",url:"/roles/config/list",data:t})}export{a,e as b,o as g};
