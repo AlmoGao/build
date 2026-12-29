@@ -1,0 +1,1 @@
+import{cL as s}from"./d855c5ed.js";const r=r=>s.read(["ipo","list",r])?.data||null,a=(r,a)=>s.write(["ipo","list",r],a),i=r=>s.isUser(r)&&s.read(["ipo","orders"])?.data||null,e=(r,a)=>{s.isUser(r)&&s.write(["ipo","orders"],a)};export{r as a,a as b,i as g,e as s};
