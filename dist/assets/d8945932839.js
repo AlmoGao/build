@@ -1,0 +1,1 @@
+const n={amcoin:{baibeiqianlibi:"Khám phá các đồng tiền mã hóa có tiềm năng tăng 100x",buzhuomeiyige:"Nắm bắt mọi tín hiệu của thị trường tăng giá",jianguanxinxi:"Thông tin về cơ quan quản lý"},zichan:{youdunqianbaochongzhi:"Nạp tiền mã hóa",youdunqianbao:"Tiền mã hóa"}};export{n as default};

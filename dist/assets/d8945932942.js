@@ -1,0 +1,1 @@
+const i={yingshe:{miaoheyue:"Opsi",miaoheyuejiaoyi:"Perdagangan Opsi"},jiaoyi:{yujikuisun:"Kerugian",yujiyingli:"Keuntungan",yuguyingkuie:"Jumlah Laba/Rugi",yuqiyingkuilv:"Tingkat Laba/Rugi",maizhang:"Long",maidie:"Short"}};export{i as default};

@@ -1,0 +1,1 @@
+const i={yingshe:{miaoheyue:"Quyền chọn nhị phân",miaoheyuejiaoyi:"Giao dịch quyền chọn"},jiaoyi:{maizhang:"Mua (Long)",maidie:"Bán (Short)",yujikuisun:"Thua lỗ",yujiyingli:"Lợi nhuận",yuguyingkuie:"Số tiền Lãi/Lỗ",yuqiyingkuilv:"Tỷ lệ Lãi/Lỗ"}};export{i as default};

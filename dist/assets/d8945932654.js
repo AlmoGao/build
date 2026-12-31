@@ -1,0 +1,1 @@
+const i={yingshe:{miaoheyue:"Options",miaoheyuejiaoyi:"Négociation d’options"},jiaoyi:{yujikuisun:"Perte",yujiyingli:"Profit",yuguyingkuie:"Montant du Profit/Perte",yuqiyingkuilv:"Taux de Profit/Perte",maizhang:"Position longue",maidie:"Position courte"}};export{i as default};

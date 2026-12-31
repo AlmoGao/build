@@ -1,0 +1,1 @@
+const a={yingshe:{miaoheyue:"Opção",miaoheyuejiaoyi:"Negociação de Opções"},sprken:{jiaoyiquanqiu:"Negocie no mundo todo",lianjieweilai:"Conecte-se ao futuro",jiamishijie:"Explore livremente o mundo das criptomoedas"},zichan:{youdunqianbaochongzhi:"Recarga da carteira",youdunqianbao:"Recarga da carteira"},aurexion:{jianguanwenjian:"Documentos Regulatórios"}};export{a as default};

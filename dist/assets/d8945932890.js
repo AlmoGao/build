@@ -1,0 +1,1 @@
+const i={yingshe:{miaoheyue:"Quyền chọn",miaoheyuejiaoyi:"Giao dịch quyền chọn"},okx:{jiaoyiquanqiu:"Giao dịch toàn cầu",lianjieweilai:"Kết nối tương lai",jiamishijie:"Tự do khám phá thế giới tiền mã hóa"}};export{i as default};

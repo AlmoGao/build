@@ -1,0 +1,1 @@
+const n={amcoin:{baibeiqianlibi:"Entdecken Sie Coins mit dem Potenzial, ihren Wert zu verhundertfachen",buzhuomeiyige:"Jedes Bullenmarktsignal erfassen",jianguanxinxi:"Regulierungsinformationen"},zichan:{youdunqianbaochongzhi:"Kryptowährungseinzahlung",youdunqianbao:"Kryptowährung"}};export{n as default};

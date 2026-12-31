@@ -1,0 +1,1 @@
+const e={web3:{caifuyueqian:"Aumente seu patrimônio",caifuyueqian2:"com negociações em um clique",weinizhuanqian:"Faça cada token render para você.",shenfenzhengdeng:"(Documento de identidade, carteira de motorista, passaporte etc.)"}};export{e as default};

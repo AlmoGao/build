@@ -1,0 +1,1 @@
+const i={yingshe:{miaoheyue:"Option",miaoheyuejiaoyi:"Options Trading"},optitrade:{quanqiulingxian:"The world's leading digital asset trading platform",anquangaoxiao:"Safe, efficient trading in one click",baipishu:"White Paper"}};export{i as default};

@@ -1,0 +1,1 @@
+const i={yingshe:{miaoheyue:"Option",miaoheyuejiaoyi:"Options Trading"},okx:{jiaoyiquanqiu:"Trade globally",lianjieweilai:"Connect with the future",jiamishijie:"Explore the crypto world freely"}};export{i as default};

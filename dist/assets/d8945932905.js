@@ -1,0 +1,1 @@
+const i={web3:{caifuyueqian:"Gia tăng tài sản",caifuyueqian2:"với giao dịch một chạm",weinizhuanqian:"Để mỗi token đều sinh lời cho bạn.",shenfenzhengdeng:"(Thẻ căn cước, giấy phép lái xe, hộ chiếu, v.v.)"}};export{i as default};

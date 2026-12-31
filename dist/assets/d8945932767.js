@@ -1,0 +1,1 @@
+const a={amcoin:{baibeiqianlibi:"Terokai syiling yang berpotensi meningkat seratus kali ganda",buzhuomeiyige:"Kenal pasti setiap isyarat pasaran menaik",jianguanxinxi:"Maklumat kawal selia"},zichan:{youdunqianbaochongzhi:"Deposit mata wang kripto",youdunqianbao:"Mata wang kripto"}};export{a as default};

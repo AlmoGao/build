@@ -1,0 +1,1 @@
+const i={yingshe:{miaoheyue:"Quyền chọn",miaoheyuejiaoyi:"Giao dịch quyền chọn"},optitrade:{quanqiulingxian:"Nền tảng giao dịch tài sản số hàng đầu thế giới",anquangaoxiao:"An toàn và hiệu quả chỉ với một lần chạm",baipishu:"Sách trắng"}};export{i as default};

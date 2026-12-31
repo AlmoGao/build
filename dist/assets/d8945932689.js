@@ -1,0 +1,1 @@
+const e={web3:{caifuyueqian:"Faites fructifier votre patrimoine",caifuyueqian2:"grâce au trading en un clic",weinizhuanqian:"Faites fructifier chacun de vos jetons.",shenfenzhengdeng:"(Carte d’identité, permis de conduire, passeport, etc.)"}};export{e as default};

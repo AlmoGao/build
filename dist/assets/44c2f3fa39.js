@@ -1,1 +1,0 @@
-import{I as f}from"./44c2f3fa33.js";import{I as a,x as s}from"./44c2f3fa2.js";import"./44c2f3fa.js";import"./44c2f3fa3.js";import"./44c2f3fa34.js";import"./44c2f3fa35.js";import"./44c2f3fa36.js";import"./44c2f3fa37.js";import"./44c2f3fa38.js";const o={__name:"AIF",setup:o=>(o,t)=>(s(),a(f,{page:"f"}))};export{o as default};

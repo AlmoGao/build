@@ -1,1 +1,0 @@
-import{cF as s}from"./44c2f3fa.js";import{v as r,x as c,A as t,u as a}from"./44c2f3fa2.js";const e=["srcset"],o=["src"],u={__name:"AvifImg",props:{src:{type:String,default:""}},setup(u){const f=u;return(u,l)=>(c(),r("picture",null,[t("source",{srcset:a(s)(f.src)},null,8,e),t("img",{src:a(s)(f.src),alt:""},null,8,o)]))}};export{u as _};
