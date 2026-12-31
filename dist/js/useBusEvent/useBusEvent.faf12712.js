@@ -1,0 +1,1 @@
+import"../vue/vue.28a3ad65.js";import{l as e,D as p}from"../@vue/@vue.ff3f9db9.js";function c(t,o){const n=e(),s=n.appContext.config.globalProperties.$mitt,a=o!=null?o:`update:${n.type.name}`;s.on(a,t),p(()=>s.off(a,t))}export{c as u};
